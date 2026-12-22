@@ -1,13 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "*"
 license = "CC0"
-issueTrackerURL = "https://AuthorExample/TempLate/issues"
+issueTrackerURL = "https://Nazor/CreateSteelmaking/issues"
 
 [[mods]]
 modId = "${id}"
 version = "${version}"
 displayName = "${name}"
-authors = "AuthorExample"
+authors = "Nazor"
 description = ""
 logoFile = "assets/${id}/icon.png"
 logoBlur = false

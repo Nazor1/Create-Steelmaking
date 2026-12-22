@@ -1,4 +1,4 @@
-package com.example.template
+package com.nazor.create_steelmaking
 
 import com.simibubi.create.foundation.data.CreateRegistrate
 import com.tterrag.registrate.util.entry.ItemEntry
@@ -6,10 +6,10 @@ import net.minecraft.world.item.Item
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 
-object TemplateInit {
-    const val MOD_ID: String = /*$ mod_id*/"template"
+object CreateSteelmakingInit {
+    const val MOD_ID: String = /*$ mod_id*/"create_steelmaking"
     @JvmField
-    val LOGGER: Logger = LoggerFactory.getLogger("Template")
+    val LOGGER: Logger = LoggerFactory.getLogger("CreateSteelmaking")
     lateinit var PLATFORM: ModPlatform
     @JvmField
     var REGISTRATE: CreateRegistrate = CreateRegistrate.create(MOD_ID)

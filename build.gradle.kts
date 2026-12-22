@@ -22,6 +22,7 @@ architectury.common(stonecutter.tree.branches.mapNotNull {
 })
 
 repositories {
+    maven("https://repo.nyon.dev/releases") // KLF
     maven("https://maven.neoforged.net/releases/")
     maven("https://maven.terraformersmc.com/")
     maven("https://maven.nucleoid.xyz/")
@@ -32,7 +33,6 @@ repositories {
     maven("https://maven.ithundxr.dev/snapshots") // Registrate
     maven("https://maven.jamieswhiteshirt.com/libs-release") // Reach Entity Attributes
     maven("https://raw.githubusercontent.com/Fuzss/modresources/main/maven") // Forge Config API Port
-    maven("https://repo.nyon.dev/releases") // KLF
 }
 
 dependencies {
@@ -149,7 +149,7 @@ publishMods {
     displayName = "${mod.name} ${loader.replaceFirstChar { it.uppercase() }} ${property("mod.mc_title")}-${mod.version}"
     version = mod.version
     changelog = rootProject.file("CHANGELOG.md").readText()
-    type = BETA
+    type = ALPHA
 
     modLoaders.add(loader)
 

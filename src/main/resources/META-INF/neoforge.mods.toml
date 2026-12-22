@@ -1,13 +1,13 @@
 modLoader = "klf"
 loaderVersion = "[1,)"
-license = "CC0"
-issueTrackerURL = "https://AuthorExample/TempLate/issues"
+license = "MIT (code), All Rights Reserved (assets)"
+issueTrackerURL = "https://github.com/Nazor1/Create-Steelmaking/issues"
 
 [[mods]]
 modId = "${id}"
 version = "${version}"
 displayName = "${name}"
-authors = "AuthorExample"
+authors = "Nazor"
 description = ""
 logoFile = "assets/${id}/icon.png"
 logoBlur = false

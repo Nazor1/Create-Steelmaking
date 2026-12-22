@@ -1,7 +1,7 @@
 //? if fabric {
-/*package com.example.template.platforms.fabric.data
+/*package com.nazor.create_steelmaking.platforms.fabric.data
 
-import com.example.template.TempLateInit
+import com.nazor.create_steelmaking.CreateSteelmakingInit
 
 import io.github.fabricators_of_create.porting_lib.data.ExistingFileHelper
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint
@@ -12,7 +12,7 @@ object FabricDatagen : DataGeneratorEntrypoint {
     override fun onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         val pack = fabricDataGenerator.createPack()
         val helper = ExistingFileHelper.withResources(fabricDataGenerator.getModContainer().findPath("./").orElseThrow())
-        TempLateInit.REGISTRATE.setupDatagen(pack, helper)
+        CreateSteelmakingInit.REGISTRATE.setupDatagen(pack, helper)
     }
 }
 *///?}

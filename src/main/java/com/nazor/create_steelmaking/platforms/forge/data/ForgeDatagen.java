@@ -1,5 +1,5 @@
 //? if forge {
-/*package com.example.template.platforms.forge.data;
+/*package com.nazor.create_steelmaking.platforms.forge.data;
 
 import net.minecraftforge.data.event.GatherDataEvent;
 

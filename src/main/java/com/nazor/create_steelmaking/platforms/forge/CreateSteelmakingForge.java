@@ -1,9 +1,9 @@
 //? if forge {
-/*package com.example.template.platforms.forge;
+/*package com.nazor.create_steelmaking.platforms.forge;
 
-import com.example.template.ModPlatform;
-import com.example.template.TempLateInit;
-import com.example.template.platforms.forge.data.ForgeDatagen;
+import com.nazor.create_steelmaking.ModPlatform;
+import com.nazor.create_steelmaking.CreateSteelmakingInit;
+import com.nazor.create_steelmaking.platforms.forge.data.ForgeDatagen;
 
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModList;
@@ -15,14 +15,14 @@ import org.jetbrains.annotations.NotNull;
 // casting the Kotlin counterpart of FMLJavaModLoadingContext provided
 // by FLK. Nonetheless, this seems to fix it for now.
 
-@Mod(/^$ annotation_id^/"template")
-public class TempLateForge {
-    public TempLateForge() {
+@Mod(/^$ annotation_id^/"create_steelmaking")
+public class CreateSteelmakingForge {
+    public CreateSteelmakingForge() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
-        TempLateInit.REGISTRATE.registerEventListeners(bus);
+        CreateSteelmakingInit.REGISTRATE.registerEventListeners(bus);
         // Uncomment for datagen
 //        bus.addListener(ForgeDatagen::onGatherData);
-        TempLateInit.entrypoint(new ForgePlatform());
+        CreateSteelmakingInit.entrypoint(new ForgePlatform());
     }
 
     public static class ForgePlatform implements ModPlatform {

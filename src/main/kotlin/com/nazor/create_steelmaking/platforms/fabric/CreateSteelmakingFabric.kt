@@ -1,14 +1,14 @@
 //? if fabric {
-/*package com.example.template.platforms.fabric
+/*package com.nazor.create_steelmaking.platforms.fabric
 
-import com.example.template.ModPlatform
-import com.example.template.TemplateInit
+import com.nazor.create_steelmaking.ModPlatform
+import com.nazor.create_steelmaking.CreateSteelmakingInit
 import net.fabricmc.api.ModInitializer
 import net.fabricmc.loader.api.FabricLoader
 
-class TemplateFabric : ModInitializer {
+class CreateSteelmakingFabric : ModInitializer {
     override fun onInitialize() {
-        TemplateInit.entrypoint(FabricPlatform())
+        CreateSteelmakingInit.entrypoint(FabricPlatform())
     }
 
     class FabricPlatform : ModPlatform {
