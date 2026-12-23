@@ -1,8 +1,11 @@
 package com.nazor.create_steelmaking
 
 import com.simibubi.create.foundation.data.CreateRegistrate
-import com.tterrag.registrate.util.entry.ItemEntry
-import net.minecraft.world.item.Item
+import com.simibubi.create.foundation.item.ItemDescription
+import com.simibubi.create.foundation.item.KineticStats
+import com.simibubi.create.foundation.item.TooltipModifier
+import net.createmod.catnip.lang.FontHelper
+import net.minecraft.resources.ResourceLocation
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 
@@ -14,16 +17,26 @@ object CreateSteelmakingInit {
     @JvmField
     var REGISTRATE: CreateRegistrate = CreateRegistrate.create(MOD_ID)
 
-    val ITEM: ItemEntry<Item?> = REGISTRATE
-        .item<Item?>("item", ::Item)
-        .defaultModel()
-        .register()
-
     @JvmStatic
     fun entrypoint(platform: ModPlatform) {
         PLATFORM = platform
         LOGGER.info("Started mod in ${PLATFORM.getModLoader()} loader")
+
+        // Hold Shift description, stress info
+        REGISTRATE.setTooltipModifierFactory { item ->
+            // Uncached, hidden content can change
+            TooltipModifier { context ->
+                ItemDescription.create(item, FontHelper.Palette.STANDARD_CREATE)
+                    ?.let { context.toolTip.addAll(1, it.currentLines) }
+            }.andThen(TooltipModifier.mapNull(KineticStats.create(item)))
+        }
+        SteelmakingCreativeTab.register()
+        SteelmakingFluids.register()
+        SteelmakingBlocks.register()
+        SteelmakingBlockEntities.register()
         //? if fabric
         //REGISTRATE.register();
     }
+
+    fun id(path: String): ResourceLocation = ResourceLocation.fromNamespaceAndPath(MOD_ID, path)
 }

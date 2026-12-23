@@ -1,0 +1,12 @@
+{
+  "block.create_steelmaking.air_separator": "ɹoʇɐɹɐdǝS ɹıⱯ",
+  "block.create_steelmaking.air_separator.tooltip.behaviour1": "˙‾pǝǝdS‾ ɥʇıʍ sǝןɐɔs uoıʇɔnpoɹԀ ˙‾ʇno pǝdıd‾ ǝq oʇ ʎpɐǝɹ '‾uǝbʎxO‾ sǝɔnpoɹԀ",
+  "block.create_steelmaking.air_separator.tooltip.condition1": "sɔıʇǝuıʞ ʎq pǝɹǝʍoԀ uǝɥM",
+  "block.create_steelmaking.air_separator.tooltip.summary": "˙‾ɹıɐ‾ ǝɥʇ ɯoɹɟ ‾uǝbʎxO‾ sǝʇɐɹɐdǝS",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.behaviour1": "˙‾pǝǝdS‾ ɥʇıʍ sǝןɐɔs uoıʇɔnpoɹԀ ˙‾ʇno pǝdıd‾ ǝq oʇ ʎpɐǝɹ '‾uǝboɹʇıN‾ puɐ ‾uǝbʎxO‾ sǝɔnpoɹԀ",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.condition1": "sɔıʇǝuıʞ ʎq pǝɹǝʍoԀ uǝɥM",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.summary": "˙‾ɹıɐ‾ ǝɥʇ ɯoɹɟ ‾uǝboɹʇıN‾ puɐ ‾uǝbʎxO‾ sǝʇɐɹɐdǝS",
+  "fluid.create_steelmaking.nitrogen": "uǝboɹʇıN",
+  "fluid.create_steelmaking.oxygen": "uǝbʎxO",
+  "itemGroup.create_steelmaking": "buıʞɐɯןǝǝʇS :ǝʇɐǝɹƆ"
+}

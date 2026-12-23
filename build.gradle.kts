@@ -33,6 +33,7 @@ repositories {
     maven("https://maven.ithundxr.dev/snapshots") // Registrate
     maven("https://maven.jamieswhiteshirt.com/libs-release") // Reach Entity Attributes
     maven("https://raw.githubusercontent.com/Fuzss/modresources/main/maven") // Forge Config API Port
+    strictMaven("https://maven.blamejared.com/", "JEI", "mezz.jei") // JEI
 }
 
 dependencies {
@@ -83,12 +84,15 @@ dependencies {
         compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-$minecraft:${mod.dep("flywheel")}")
         runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-$minecraft:${mod.dep("flywheel")}")
         implementation("com.tterrag.registrate:Registrate:${mod.dep("registrate")}")
+
+        // JEI
+        compileOnly("mezz.jei:jei-$minecraft-common-api:${mod.dep("jei")}")
+        compileOnly("mezz.jei:jei-$minecraft-neoforge-api:${mod.dep("jei")}")
     }
 }
 
-// Uncomment for datagen
-//val generatedSources = file("src/generated/resources")
-//val existingSources = file("../../src/main/resources")
+val generatedSources = file("src/generated/resources")
+val existingSources = file("../../src/main/resources")
 
 loom {
     accessWidenerPath = rootProject.file("src/main/resources/${mod.id}.accesswidener")
@@ -104,33 +108,35 @@ loom {
             "${mod.id}-forge.mixins.json",
         )
     }
-    // Uncomment for datagen
-//    if (loader == "neoforge" || loader == "forge") {
-//        runs {
-//            create("data") {
-//                data()
-//                programArgs(
-//                    "--mod", mod.id,
-//                    "--output", generatedSources.absolutePath,
-//                    "--existing", existingSources.absolutePath,
-//                    "--all"
-//                )
-//            }
-//        }
-//    }
+    if (loader == "neoforge" || loader == "forge") {
+        runs {
+            create("data") {
+                data()
+                runDir = "run/data"
+                programArgs(
+                    "--mod", mod.id,
+                    "--output", generatedSources.absolutePath,
+                    "--existing", existingSources.absolutePath,
+                    "--existing-mod", "create",
+                    "--all"
+                )
+            }
+        }
+    }
 }
 
-// Uncomment for datagen
+// Fabric datagen
 //fabricApi {
 //    configureDataGeneration {
 //        client = true
 //        modId = mod.id
 //    }
 //}
-//
-//sourceSets.main {
-//    resources.srcDir(generatedSources)
-//}
+
+sourceSets.main {
+    resources.srcDir(generatedSources)
+    resources.exclude(".cache")
+}
 
 val localProperties = Properties()
 val localPropertiesFile = rootProject.file("local.properties")

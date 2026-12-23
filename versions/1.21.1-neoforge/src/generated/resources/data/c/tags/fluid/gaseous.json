@@ -1,0 +1,10 @@
+{
+  "values": [
+    "create_steelmaking:flowing_oxygen",
+    "create_steelmaking:oxygen",
+    {
+      "id": "#create_steelmaking:requested/nitrogen",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "block.create_steelmaking.air_separator": "Air Separator",
+  "block.create_steelmaking.air_separator.tooltip.behaviour1": "Produces _Oxygen_, ready to be _piped out_. Production scales with _Speed_.",
+  "block.create_steelmaking.air_separator.tooltip.condition1": "When Powered by Kinetics",
+  "block.create_steelmaking.air_separator.tooltip.summary": "Separates _Oxygen_ from the _air_.",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.behaviour1": "Produces _Oxygen_ and _Nitrogen_, ready to be _piped out_. Production scales with _Speed_.",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.condition1": "When Powered by Kinetics",
+  "block.create_steelmaking.air_separator.with_nitrogen.tooltip.summary": "Separates _Oxygen_ and _Nitrogen_ from the _air_.",
+  "fluid.create_steelmaking.nitrogen": "Nitrogen",
+  "fluid.create_steelmaking.oxygen": "Oxygen",
+  "itemGroup.create_steelmaking": "Create: Steelmaking"
+}
