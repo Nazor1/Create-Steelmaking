@@ -12,12 +12,6 @@ description = ""
 logoFile = "assets/${id}/icon.png"
 logoBlur = false
 
-[[mixins]]
-config = "${id}-common.mixins.json"
-
-[[mixins]]
-config = "${id}-neoforge.mixins.json"
-
 [[dependencies.${id}]]
 modId = "create"
 type = "required"

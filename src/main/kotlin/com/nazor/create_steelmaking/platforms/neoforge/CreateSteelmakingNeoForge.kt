@@ -6,7 +6,6 @@ import com.nazor.create_steelmaking.CreateSteelmakingInit
 import com.nazor.create_steelmaking.SteelmakingBlockEntities
 import com.nazor.create_steelmaking.SteelmakingConfig
 import com.nazor.create_steelmaking.SteelmakingPartialModels
-import com.nazor.create_steelmaking.platforms.neoforge.data.NeoForgeDatagen
 import dev.nyon.klf.KotlinModContainer
 import net.neoforged.api.distmarker.Dist
 import net.neoforged.bus.api.IEventBus
@@ -21,8 +20,6 @@ import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent
 class CreateSteelmakingNeoForge(bus: IEventBus, container: ModContainer, kotlinModContainer: KotlinModContainer, dist: Dist) {
     init {
         CreateSteelmakingInit.REGISTRATE.registerEventListeners(bus)
-        // Uncomment for datagen
-//        bus.addListener(NeoForgeDatagen::onGatherData)
         container.registerConfig(ModConfig.Type.SERVER, SteelmakingConfig.SPEC)
         bus.addListener(RegisterCapabilitiesEvent::class.java, ::registerCapabilities)
         CreateSteelmakingInit.entrypoint(NeoForgePlatform())
