@@ -40,6 +40,10 @@ object SteelmakingFluids {
         TagKey.create(Registries.FLUID, ResourceLocation.fromNamespaceAndPath("c", name))
 
     fun register() {
+        // Tag names for recipe viewers
+        CreateSteelmakingInit.REGISTRATE.addRawLang("tag.fluid.c.oxygen", "Oxygen")
+        CreateSteelmakingInit.REGISTRATE.addRawLang("tag.fluid.c.nitrogen", "Nitrogen")
+
         // Hidden nitrogen stays out of the common tags, JEI lists their contents
         CreateSteelmakingInit.REGISTRATE.addDataGenerator<RegistrateTagsProvider<Fluid>>(ProviderType.FLUID_TAGS) { provider ->
             for (tag in listOf(commonTag("nitrogen"), Tags.Fluids.GASEOUS))

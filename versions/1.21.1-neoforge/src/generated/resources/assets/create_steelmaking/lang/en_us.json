@@ -8,5 +8,7 @@
   "block.create_steelmaking.air_separator.with_nitrogen.tooltip.summary": "Separates _Oxygen_ and _Nitrogen_ from the _air_.",
   "fluid.create_steelmaking.nitrogen": "Nitrogen",
   "fluid.create_steelmaking.oxygen": "Oxygen",
-  "itemGroup.create_steelmaking": "Create: Steelmaking"
+  "itemGroup.create_steelmaking": "Create: Steelmaking",
+  "tag.fluid.c.nitrogen": "Nitrogen",
+  "tag.fluid.c.oxygen": "Oxygen"
 }

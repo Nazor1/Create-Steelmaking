@@ -8,5 +8,7 @@
   "block.create_steelmaking.air_separator.with_nitrogen.tooltip.summary": "˙‾ɹıɐ‾ ǝɥʇ ɯoɹɟ ‾uǝboɹʇıN‾ puɐ ‾uǝbʎxO‾ sǝʇɐɹɐdǝS",
   "fluid.create_steelmaking.nitrogen": "uǝboɹʇıN",
   "fluid.create_steelmaking.oxygen": "uǝbʎxO",
-  "itemGroup.create_steelmaking": "buıʞɐɯןǝǝʇS :ǝʇɐǝɹƆ"
+  "itemGroup.create_steelmaking": "buıʞɐɯןǝǝʇS :ǝʇɐǝɹƆ",
+  "tag.fluid.c.nitrogen": "uǝboɹʇıN",
+  "tag.fluid.c.oxygen": "uǝbʎxO"
 }

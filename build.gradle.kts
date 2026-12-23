@@ -34,6 +34,7 @@ repositories {
     maven("https://maven.jamieswhiteshirt.com/libs-release") // Reach Entity Attributes
     maven("https://raw.githubusercontent.com/Fuzss/modresources/main/maven") // Forge Config API Port
     strictMaven("https://maven.blamejared.com/", "JEI", "mezz.jei") // JEI
+    strictMaven("https://repo.sleeping.town/", "EMI", "dev.emi") // EMI
 }
 
 dependencies {
@@ -88,6 +89,9 @@ dependencies {
         // JEI
         compileOnly("mezz.jei:jei-$minecraft-common-api:${mod.dep("jei")}")
         compileOnly("mezz.jei:jei-$minecraft-neoforge-api:${mod.dep("jei")}")
+
+        // EMI
+        compileOnly("dev.emi:emi-neoforge:${mod.dep("emi")}:api")
     }
 }
 
@@ -212,6 +216,8 @@ val buildAndCollect = tasks.register<Copy>("buildAndCollect") {
 }
 
 tasks.processResources {
+    // NeoForge files only
+    if (loader == "neoforge") exclude("fabric.mod.json", "META-INF/mods.toml", "*-fabric.mixins.json", "*-forge.mixins.json")
     properties(
         listOf("fabric.mod.json"),
         "id" to mod.id,
