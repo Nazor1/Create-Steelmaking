@@ -1,0 +1,20 @@
+modLoader = "klf"
+loaderVersion = "[1,)"
+license = "MIT (code), All Rights Reserved (assets)"
+issueTrackerURL = "https://github.com/Nazor1/Create-Steelmaking/issues"
+
+[[mods]]
+modId = "${id}"
+version = "${version}"
+displayName = "${name}"
+authors = "Nazor"
+description = ""
+logoFile = "assets/${id}/icon.png"
+logoBlur = false
+
+[[dependencies.${id}]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.10,6.1.0)"
+ordering = "NONE"
+side = "BOTH"

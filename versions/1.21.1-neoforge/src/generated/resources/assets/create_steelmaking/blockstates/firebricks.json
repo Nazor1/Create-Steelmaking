@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "create_steelmaking:block/firebricks"
+      },
+      {
+        "model": "create_steelmaking:block/firebricks_1"
+      },
+      {
+        "model": "create_steelmaking:block/firebricks_2"
+      }
+    ]
+  }
+}

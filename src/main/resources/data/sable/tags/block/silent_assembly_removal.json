@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create_steelmaking:coke_oven", "required": false }
+  ]
+}

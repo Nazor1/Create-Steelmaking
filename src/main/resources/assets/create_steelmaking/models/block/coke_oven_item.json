@@ -1,0 +1,59 @@
+{
+  "render_type": "minecraft:cutout_mipped",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "create_steelmaking:block/coke_oven_front",
+    "side": "create_steelmaking:block/firebricks",
+    "top": "create_steelmaking:block/firebricks",
+    "door": "create_steelmaking:block/coke_oven_door",
+    "lip": "create_steelmaking:block/coke_oven_lip",
+    "particle": "create_steelmaking:block/firebricks"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "up": { "texture": "#top" },
+        "down": { "texture": "#top" }
+      }
+    },
+    {
+      "from": [3, 2, -1],
+      "to": [13, 14, 0],
+      "faces": {
+        "north": { "uv": [3, 2, 13, 14], "texture": "#door" },
+        "west": { "uv": [3, 2, 4, 14], "texture": "#door" },
+        "east": { "uv": [12, 2, 13, 14], "texture": "#door" },
+        "up": { "uv": [3, 2, 13, 3], "texture": "#door" },
+        "down": { "uv": [3, 13, 13, 14], "texture": "#door" }
+      }
+    },
+    {
+      "from": [4, 7, -2],
+      "to": [6, 9, -1],
+      "faces": {
+        "north": { "uv": [0, 0, 2, 2], "texture": "#door" },
+        "west": { "uv": [0, 0, 1, 2], "texture": "#door" },
+        "east": { "uv": [0, 0, 1, 2], "texture": "#door" },
+        "up": { "uv": [0, 0, 2, 1], "texture": "#door" },
+        "down": { "uv": [0, 0, 2, 1], "texture": "#door" }
+      }
+    },
+    {
+      "from": [3, 1, -1],
+      "to": [13, 2, 0],
+      "faces": {
+        "north": { "uv": [3, 0, 13, 1], "texture": "#lip" },
+        "up": { "uv": [3, 0, 13, 1], "texture": "#lip" },
+        "down": { "uv": [3, 0, 13, 1], "texture": "#lip" },
+        "west": { "uv": [3, 0, 4, 1], "texture": "#lip" },
+        "east": { "uv": [12, 0, 13, 1], "texture": "#lip" }
+      }
+    }
+  ]
+}

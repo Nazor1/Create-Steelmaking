@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "#create_steelmaking:requested/nitrogen",
+      "required": false
+    }
+  ]
+}

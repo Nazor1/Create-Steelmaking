@@ -1,0 +1,7 @@
+{
+  "type": "create_steelmaking:coking",
+  "ingredient": { "item": "minecraft:coal" },
+  "result": { "id": "create_steelmaking:coal_coke" },
+  "experience": 0.1,
+  "cookingtime": 3600
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create_steelmaking:firebricks"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "BSB",
+    "SFS",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_steelmaking:coke_oven"
+  }
+}

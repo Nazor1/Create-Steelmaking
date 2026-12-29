@@ -1,0 +1,2069 @@
+{
+  "credit": "Original model for Create: Steelmaking",
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "create:block/brass_casing",
+    "axis_top": "create:block/axis_top",
+    "brass_block": "create:block/brass_block",
+    "brass_casing": "create:block/brass_casing",
+    "brass_gearbox": "create:block/brass_gearbox",
+    "chute_hole": "create:block/chute_hole",
+    "fan_blades": "create:block/fan_blades",
+    "fan_grille": "create_steelmaking:block/air_separator/fan_grille",
+    "funnel": "create:block/funnel/brass_funnel_neutral",
+    "label_nitrogen": "create_steelmaking:block/air_separator/label_nitrogen",
+    "label_oxygen": "create_steelmaking:block/air_separator/label_oxygen",
+    "pipes": "create:block/pipes",
+    "rim_nitrogen": "create_steelmaking:block/air_separator/rim_nitrogen",
+    "rim_oxygen": "create_steelmaking:block/air_separator/rim_oxygen",
+    "rsc_top": "create:block/rotation_speed_controller_top",
+    "tank_nitrogen": "create_steelmaking:block/air_separator/tank_nitrogen",
+    "tank_oxygen": "create_steelmaking:block/air_separator/tank_oxygen",
+    "tank_top_nitrogen": "create_steelmaking:block/air_separator/tank_top_nitrogen",
+    "tank_top_oxygen": "create_steelmaking:block/air_separator/tank_top_oxygen"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            0,
+            16,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "north",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            14,
+            0,
+            16,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "south",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "underside_edge_front",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        0,
+        2
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#brass_block",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "underside_edge_back",
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        0,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": "#brass_block",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "underside_edge_west",
+      "from": [
+        0,
+        0,
+        2
+      ],
+      "to": [
+        2,
+        0,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#brass_block",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "underside_edge_east",
+      "from": [
+        14,
+        0,
+        2
+      ],
+      "to": [
+        16,
+        0,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            14,
+            2,
+            16,
+            14
+          ],
+          "texture": "#brass_block",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "underside",
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        1,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#brass_gearbox",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "ledge_front",
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        2
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            14,
+            0,
+            15,
+            8
+          ],
+          "texture": "#funnel",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "ledge_back",
+      "from": [
+        0,
+        4,
+        14
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            14,
+            0,
+            15,
+            8
+          ],
+          "texture": "#funnel",
+          "rotation": 270
+        }
+      }
+    },
+    {
+      "name": "ledge_west",
+      "from": [
+        0,
+        4,
+        2
+      ],
+      "to": [
+        2,
+        4,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            14,
+            0.5,
+            15,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "ledge_east",
+      "from": [
+        14,
+        4,
+        2
+      ],
+      "to": [
+        16,
+        4,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            15,
+            0.5,
+            14,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "floor",
+      "from": [
+        2,
+        4,
+        2
+      ],
+      "to": [
+        14,
+        4,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#brass_casing"
+        }
+      }
+    },
+    {
+      "name": "nitrogen_tank_front",
+      "from": [
+        2,
+        4,
+        3
+      ],
+      "to": [
+        6,
+        13,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            9
+          ],
+          "texture": "#label_nitrogen"
+        },
+        "west": {
+          "uv": [
+            6,
+            3,
+            7,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        },
+        "east": {
+          "uv": [
+            6,
+            3,
+            7,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        }
+      }
+    },
+    {
+      "name": "nitrogen_tank_back",
+      "from": [
+        2,
+        4,
+        12
+      ],
+      "to": [
+        6,
+        13,
+        13
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            4,
+            9
+          ],
+          "texture": "#label_nitrogen"
+        },
+        "west": {
+          "uv": [
+            15,
+            3,
+            16,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        },
+        "east": {
+          "uv": [
+            15,
+            3,
+            16,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        }
+      }
+    },
+    {
+      "name": "nitrogen_tank_edge_0",
+      "from": [
+        1,
+        4,
+        4
+      ],
+      "to": [
+        2,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            3,
+            1,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        },
+        "south": {
+          "uv": [
+            0,
+            3,
+            1,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        },
+        "up": {
+          "uv": [
+            1,
+            4,
+            2,
+            12
+          ],
+          "texture": "#tank_top_nitrogen"
+        }
+      }
+    },
+    {
+      "name": "nitrogen_tank_edge_1",
+      "from": [
+        6,
+        4,
+        4
+      ],
+      "to": [
+        7,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            3,
+            6,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        },
+        "south": {
+          "uv": [
+            5,
+            3,
+            6,
+            12
+          ],
+          "texture": "#tank_nitrogen"
+        }
+      }
+    },
+    {
+      "name": "oxygen_tank_front",
+      "from": [
+        10,
+        4,
+        3
+      ],
+      "to": [
+        14,
+        13,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            9
+          ],
+          "texture": "#label_oxygen"
+        },
+        "west": {
+          "uv": [
+            6,
+            3,
+            7,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        },
+        "east": {
+          "uv": [
+            6,
+            3,
+            7,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        }
+      }
+    },
+    {
+      "name": "oxygen_tank_back",
+      "from": [
+        10,
+        4,
+        12
+      ],
+      "to": [
+        14,
+        13,
+        13
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            4,
+            9
+          ],
+          "texture": "#label_oxygen"
+        },
+        "west": {
+          "uv": [
+            15,
+            3,
+            16,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        },
+        "east": {
+          "uv": [
+            15,
+            3,
+            16,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        }
+      }
+    },
+    {
+      "name": "oxygen_tank_edge_0",
+      "from": [
+        9,
+        4,
+        4
+      ],
+      "to": [
+        10,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            3,
+            1,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        },
+        "south": {
+          "uv": [
+            0,
+            3,
+            1,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        }
+      }
+    },
+    {
+      "name": "oxygen_tank_edge_1",
+      "from": [
+        14,
+        4,
+        4
+      ],
+      "to": [
+        15,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            3,
+            6,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        },
+        "south": {
+          "uv": [
+            5,
+            3,
+            6,
+            12
+          ],
+          "texture": "#tank_oxygen"
+        },
+        "up": {
+          "uv": [
+            14,
+            4,
+            15,
+            12
+          ],
+          "texture": "#tank_top_oxygen"
+        }
+      }
+    },
+    {
+      "name": "divider",
+      "from": [
+        7,
+        4,
+        2
+      ],
+      "to": [
+        9,
+        13,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            2,
+            15,
+            6.5
+          ],
+          "texture": "#funnel"
+        },
+        "south": {
+          "uv": [
+            14,
+            2,
+            15,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "oxygen_port",
+      "from": [
+        14.85,
+        2.9,
+        2.9
+      ],
+      "to": [
+        16,
+        13.1,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_oxygen"
+        },
+        "south": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_oxygen"
+        },
+        "east": {
+          "uv": [
+            11,
+            11,
+            16,
+            16
+          ],
+          "texture": "#pipes",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_oxygen"
+        },
+        "west": {
+          "uv": [
+            2.9,
+            2.9,
+            13.1,
+            13.1
+          ],
+          "texture": "#tank_oxygen"
+        }
+      }
+    },
+    {
+      "name": "nitrogen_port",
+      "from": [
+        0,
+        2.9,
+        2.9
+      ],
+      "to": [
+        1.15,
+        13.1,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_nitrogen"
+        },
+        "south": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_nitrogen"
+        },
+        "west": {
+          "uv": [
+            11,
+            11,
+            16,
+            16
+          ],
+          "texture": "#pipes",
+          "cullface": "west"
+        },
+        "up": {
+          "uv": [
+            0,
+            3,
+            1,
+            13
+          ],
+          "texture": "#rim_nitrogen"
+        },
+        "east": {
+          "uv": [
+            2.9,
+            2.9,
+            13.1,
+            13.1
+          ],
+          "texture": "#tank_nitrogen"
+        }
+      }
+    },
+    {
+      "name": "intake_deck",
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#brass_casing"
+        }
+      }
+    },
+    {
+      "name": "plate_ledge_front",
+      "from": [
+        2,
+        14,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        3
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            6,
+            14,
+            7
+          ],
+          "texture": "#brass_casing"
+        }
+      }
+    },
+    {
+      "name": "plate_ledge_back",
+      "from": [
+        2,
+        14,
+        13
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            11,
+            14,
+            12
+          ],
+          "texture": "#brass_casing"
+        }
+      }
+    },
+    {
+      "name": "plate_ledge_west",
+      "from": [
+        2,
+        14,
+        3
+      ],
+      "to": [
+        3,
+        14,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3,
+            6,
+            13,
+            7
+          ],
+          "texture": "#brass_casing",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "plate_ledge_east",
+      "from": [
+        13,
+        14,
+        3
+      ],
+      "to": [
+        14,
+        14,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3,
+            11,
+            13,
+            12
+          ],
+          "texture": "#brass_casing",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "intake_wall_north_a",
+      "from": [
+        3,
+        14,
+        3
+      ],
+      "to": [
+        8,
+        16,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "south": {
+          "uv": [
+            8,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            5
+          ],
+          "texture": "#rsc_top",
+          "rotation": 270
+        },
+        "west": {
+          "uv": [
+            8,
+            10,
+            8.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_north_b",
+      "from": [
+        8,
+        14,
+        3
+      ],
+      "to": [
+        13,
+        16,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "south": {
+          "uv": [
+            13.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            11,
+            1,
+            16
+          ],
+          "texture": "#rsc_top",
+          "rotation": 270
+        },
+        "east": {
+          "uv": [
+            15.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_south_a",
+      "from": [
+        3,
+        14,
+        12
+      ],
+      "to": [
+        8,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "south": {
+          "uv": [
+            8,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            5
+          ],
+          "texture": "#rsc_top",
+          "rotation": 270
+        },
+        "west": {
+          "uv": [
+            15.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_south_b",
+      "from": [
+        8,
+        14,
+        12
+      ],
+      "to": [
+        13,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "south": {
+          "uv": [
+            13.5,
+            10,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            11,
+            1,
+            16
+          ],
+          "texture": "#rsc_top",
+          "rotation": 270
+        },
+        "east": {
+          "uv": [
+            8,
+            10,
+            8.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_west_a",
+      "from": [
+        3,
+        14,
+        4
+      ],
+      "to": [
+        4,
+        16,
+        8
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8.5,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "east": {
+          "uv": [
+            13.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            1,
+            5
+          ],
+          "texture": "#rsc_top"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_west_b",
+      "from": [
+        3,
+        14,
+        8
+      ],
+      "to": [
+        4,
+        16,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            11,
+            1,
+            15
+          ],
+          "texture": "#rsc_top"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_east_a",
+      "from": [
+        12,
+        14,
+        4
+      ],
+      "to": [
+        13,
+        16,
+        8
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8.5,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "east": {
+          "uv": [
+            13.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            1,
+            5
+          ],
+          "texture": "#rsc_top"
+        }
+      }
+    },
+    {
+      "name": "intake_wall_east_b",
+      "from": [
+        12,
+        14,
+        8
+      ],
+      "to": [
+        13,
+        16,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        },
+        "up": {
+          "uv": [
+            0,
+            11,
+            1,
+            15
+          ],
+          "texture": "#rsc_top"
+        }
+      }
+    },
+    {
+      "name": "plate_floor",
+      "from": [
+        4,
+        14,
+        4
+      ],
+      "to": [
+        12,
+        14,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#chute_hole"
+        }
+      }
+    },
+    {
+      "name": "divider_west_front",
+      "from": [
+        7,
+        4,
+        2
+      ],
+      "to": [
+        8,
+        13,
+        4
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14.5,
+            2,
+            15.5,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "divider_west_back",
+      "from": [
+        7,
+        4,
+        12
+      ],
+      "to": [
+        8,
+        13,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14.5,
+            2,
+            15.5,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "divider_east_front",
+      "from": [
+        8,
+        4,
+        2
+      ],
+      "to": [
+        9,
+        13,
+        4
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            14.5,
+            2,
+            15.5,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "divider_east_back",
+      "from": [
+        8,
+        4,
+        12
+      ],
+      "to": [
+        9,
+        13,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            14.5,
+            2,
+            15.5,
+            6.5
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_north_0",
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        7,
+        14,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            10.5,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_north_1",
+      "from": [
+        7,
+        13,
+        2
+      ],
+      "to": [
+        9,
+        14,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            10.5,
+            10,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_north_2",
+      "from": [
+        9,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            10.5,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_south_0",
+      "from": [
+        2,
+        13,
+        13
+      ],
+      "to": [
+        7,
+        14,
+        14
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            8,
+            10.5,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_south_1",
+      "from": [
+        7,
+        13,
+        13
+      ],
+      "to": [
+        9,
+        14,
+        14
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            9,
+            10.5,
+            10,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_south_2",
+      "from": [
+        9,
+        13,
+        13
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            13.5,
+            10.5,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_west_0",
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        3,
+        14,
+        7
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8,
+            10.5,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_west_1",
+      "from": [
+        2,
+        13,
+        7
+      ],
+      "to": [
+        3,
+        14,
+        9
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            9,
+            10.5,
+            10,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_west_2",
+      "from": [
+        2,
+        13,
+        9
+      ],
+      "to": [
+        3,
+        14,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13.5,
+            10.5,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_east_0",
+      "from": [
+        13,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        7
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            13.5,
+            10.5,
+            16,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_east_1",
+      "from": [
+        13,
+        13,
+        7
+      ],
+      "to": [
+        14,
+        14,
+        9
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            9,
+            10.5,
+            10,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "plate_edge_east_2",
+      "from": [
+        13,
+        13,
+        9
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            10.5,
+            10.5,
+            11
+          ],
+          "texture": "#funnel"
+        }
+      }
+    },
+    {
+      "name": "base_west_low",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        3,
+        16
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14.5,
+            0,
+            16,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "west",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "base_west_a",
+      "from": [
+        0,
+        3,
+        0
+      ],
+      "to": [
+        0,
+        4,
+        3
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14,
+            6.5,
+            14.5,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "west",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "base_west_b",
+      "from": [
+        0,
+        3,
+        13
+      ],
+      "to": [
+        0,
+        4,
+        16
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            14,
+            0,
+            14.5,
+            1.5
+          ],
+          "texture": "#funnel",
+          "cullface": "west",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "base_east_low",
+      "from": [
+        16,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        3,
+        16
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            14.5,
+            0,
+            16,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "east",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "base_east_a",
+      "from": [
+        16,
+        3,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        3
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            14,
+            0,
+            14.5,
+            1.5
+          ],
+          "texture": "#funnel",
+          "cullface": "east",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "base_east_b",
+      "from": [
+        16,
+        3,
+        13
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            14,
+            6.5,
+            14.5,
+            8
+          ],
+          "texture": "#funnel",
+          "cullface": "east",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "recess_wall_north",
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        1,
+        2
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            1,
+            0,
+            13,
+            1
+          ],
+          "texture": "#brass_block"
+        }
+      }
+    },
+    {
+      "name": "recess_wall_south",
+      "from": [
+        2,
+        0,
+        14
+      ],
+      "to": [
+        14,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            13,
+            1
+          ],
+          "texture": "#brass_block"
+        }
+      }
+    },
+    {
+      "name": "recess_wall_west",
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        2,
+        1,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            1,
+            0,
+            13,
+            1
+          ],
+          "texture": "#brass_block"
+        }
+      }
+    },
+    {
+      "name": "recess_wall_east",
+      "from": [
+        14,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        1,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            1,
+            0,
+            13,
+            1
+          ],
+          "texture": "#brass_block"
+        }
+      }
+    },
+    {
+      "name": "fan_bar_grille",
+      "from": [
+        4,
+        15.9,
+        4
+      ],
+      "to": [
+        12,
+        15.9,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#fan_grille"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#fan_grille"
+        }
+      }
+    },
+    {
+      "name": "fan_hub",
+      "from": [
+        7,
+        14,
+        7
+      ],
+      "to": [
+        9,
+        15.5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            7,
+            9,
+            8.5
+          ],
+          "texture": "#axis_top"
+        },
+        "south": {
+          "uv": [
+            7,
+            7,
+            9,
+            8.5
+          ],
+          "texture": "#axis_top"
+        },
+        "west": {
+          "uv": [
+            7,
+            7,
+            9,
+            8.5
+          ],
+          "texture": "#axis_top"
+        },
+        "east": {
+          "uv": [
+            7,
+            7,
+            9,
+            8.5
+          ],
+          "texture": "#axis_top"
+        },
+        "up": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#axis_top"
+        }
+      }
+    },
+    {
+      "name": "fan_blades",
+      "from": [
+        4,
+        15,
+        4
+      ],
+      "to": [
+        12,
+        15,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#fan_blades"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          15,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      }
+    }
+  ]
+}

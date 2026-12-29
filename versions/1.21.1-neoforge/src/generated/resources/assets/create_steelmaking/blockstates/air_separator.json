@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "create_steelmaking:block/air_separator_body",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "create_steelmaking:block/air_separator_body"
+    },
+    "facing=south": {
+      "model": "create_steelmaking:block/air_separator_body",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_steelmaking:block/air_separator_body",
+      "y": 270
+    }
+  }
+}
